@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none" role="img" aria-label="Full Stack Web Application preview screenshot">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816" />
+      <stop offset="100%" stop-color="#171333" />
+    </linearGradient>
+    <linearGradient id="acc4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="50%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="20" fill="url(#bg4)" />
+  <rect x="28" y="24" width="744" height="452" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- API / Architecture Split Panel -->
+  <rect x="48" y="48" width="338" height="404" rx="12" fill="#0F172A" stroke="#1E293B" />
+  <text x="70" y="80" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="13" font-weight="700">REST &amp; Auth Gateway</text>
+  <rect x="70" y="100" width="294" height="38" rx="8" fill="#162036" stroke="#22D3EE" stroke-opacity="0.35" />
+  <text x="86" y="123" fill="#22D3EE" font-family="ui-monospace, monospace" font-size="11" font-weight="700">POST</text>
+  <text x="130" y="123" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="11">/api/v1/auth/session</text>
+
+  <rect x="70" y="150" width="294" height="38" rx="8" fill="#162036" stroke="#A855F7" stroke-opacity="0.35" />
+  <text x="86" y="173" fill="#A855F7" font-family="ui-monospace, monospace" font-size="11" font-weight="700">GET</text>
+  <text x="130" y="173" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="11">/api/v1/workspaces/metrics</text>
+
+  <rect x="70" y="200" width="294" height="38" rx="8" fill="#162036" stroke="#3B82F6" stroke-opacity="0.35" />
+  <text x="86" y="223" fill="#3B82F6" font-family="ui-monospace, monospace" font-size="11" font-weight="700">PUT</text>
+  <text x="130" y="223" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="11">/api/v1/webhooks/dispatch</text>
+
+  <rect x="70" y="258" width="294" height="170" rx="10" fill="#070B19" stroke="#1E293B" />
+  <text x="88" y="286" fill="#34D399" font-family="ui-monospace, monospace" font-size="11">200 OK • 28ms</text>
+  <rect x="88" y="304" width="210" height="8" rx="3" fill="#475569" />
+  <rect x="88" y="324" width="246" height="8" rx="3" fill="#64748B" />
+  <rect x="88" y="344" width="184" height="8" rx="3" fill="#475569" />
+  <rect x="88" y="364" width="224" height="8" rx="3" fill="#38BDF8" fill-opacity="0.6" />
+  <rect x="88" y="384" width="150" height="8" rx="3" fill="#A855F7" fill-opacity="0.6" />
+
+  <!-- Right Live Workspace Panel -->
+  <rect x="406" y="48" width="346" height="404" rx="12" fill="#0F172A" stroke="#1E293B" />
+  <rect x="428" y="72" width="302" height="90" rx="10" fill="url(#acc4)" fill-opacity="0.16" stroke="url(#acc4)" stroke-opacity="0.4" />
+  <text x="448" y="102" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Cloud Workspace Sync</text>
+  <text x="448" y="124" fill="#94A3B8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">JWT Auth • PostgreSQL • Redis Cache</text>
+  <rect x="448" y="138" width="120" height="8" rx="4" fill="url(#acc4)" />
+
+  <rect x="428" y="182" width="144" height="118" rx="10" fill="#162036" stroke="#1E293B" />
+  <rect x="444" y="200" width="44" height="44" rx="10" fill="#7C3AED" fill-opacity="0.3" />
+  <rect x="444" y="256" width="98" height="10" rx="3" fill="#E2E8F0" />
+  <rect x="444" y="274" width="68" height="8" rx="3" fill="#64748B" />
+
+  <rect x="586" y="182" width="144" height="118" rx="10" fill="#162036" stroke="#1E293B" />
+  <rect x="602" y="200" width="44" height="44" rx="10" fill="#22D3EE" fill-opacity="0.25" />
+  <rect x="602" y="256" width="104" height="10" rx="3" fill="#E2E8F0" />
+  <rect x="602" y="274" width="76" height="8" rx="3" fill="#64748B" />
+
+  <rect x="428" y="318" width="302" height="110" rx="10" fill="#162036" stroke="#1E293B" />
+  <rect x="448" y="340" width="262" height="12" rx="4" fill="#1E293B" />
+  <rect x="448" y="340" width="198" height="12" rx="4" fill="url(#acc4)" />
+  <rect x="448" y="368" width="262" height="12" rx="4" fill="#1E293B" />
+  <rect x="448" y="368" width="230" height="12" rx="4" fill="#38BDF8" />
+  <rect x="448" y="396" width="140" height="10" rx="3" fill="#94A3B8" />
+</svg>

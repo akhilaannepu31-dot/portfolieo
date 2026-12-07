@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" fill="none" role="img" aria-label="Developer profile portrait placeholder for Annepu Akhila">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.35" />
+      <stop offset="55%" stop-color="#2563EB" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#050816" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="50%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#090D1F" stop-opacity="0.95" />
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#334155" stroke-opacity="0.25" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="480" height="480" rx="36" fill="#070B19" />
+  <rect width="480" height="480" rx="36" fill="url(#grid)" />
+  <circle cx="240" cy="210" r="210" fill="url(#bgGlow)" />
+
+  <!-- Outer subtle orbit ring -->
+  <circle cx="240" cy="220" r="158" stroke="url(#ringGrad)" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="8 8" />
+  <circle cx="240" cy="220" r="140" fill="url(#bodyGrad)" stroke="url(#ringGrad)" stroke-width="2.5" />
+
+  <!-- Minimal geometric portrait silhouette -->
+  <circle cx="240" cy="186" r="46" fill="#0B1120" stroke="url(#ringGrad)" stroke-width="2" />
+  <path d="M150 326 C158 268, 194 246, 240 246 C286 246, 322 268, 330 326" fill="#0B1120" stroke="url(#ringGrad)" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Monogram badge -->
+  <text x="240" y="196" text-anchor="middle" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="30" font-weight="700" letter-spacing="2">AA</text>
+
+  <!-- Floating code pill -->
+  <g transform="translate(88, 356)">
+    <rect width="304" height="64" rx="16" fill="url(#cardGrad)" stroke="url(#ringGrad)" stroke-opacity="0.45" stroke-width="1.2" />
+    <circle cx="28" cy="32" r="6" fill="#22D3EE" />
+    <text x="48" y="29" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">Annepu Akhila</text>
+    <text x="48" y="47" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Full Stack • AI &amp; ML • Builder</text>
+  </g>
+</svg>

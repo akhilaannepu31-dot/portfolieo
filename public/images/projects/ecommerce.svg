@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none" role="img" aria-label="E-Commerce Application preview screenshot">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B19" />
+      <stop offset="100%" stop-color="#111834" />
+    </linearGradient>
+    <linearGradient id="acc1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="20" fill="url(#bg1)" />
+  <!-- Browser Chrome -->
+  <rect x="28" y="24" width="744" height="452" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="28" y="24" width="744" height="40" rx="14" fill="#0F172A" />
+  <circle cx="52" cy="44" r="5" fill="#F43F5E" />
+  <circle cx="70" cy="44" r="5" fill="#F59E0B" />
+  <circle cx="88" cy="44" r="5" fill="#10B981" />
+  <rect x="240" y="34" width="320" height="20" rx="6" fill="#1E293B" />
+  <text x="400" y="48" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">storefront.example.dev</text>
+
+  <!-- Storefront Banner -->
+  <rect x="52" y="84" width="480" height="128" rx="12" fill="#151E38" stroke="#334155" stroke-width="1" />
+  <rect x="74" y="106" width="110" height="20" rx="10" fill="#7C3AED" fill-opacity="0.28" />
+  <text x="129" y="120" text-anchor="middle" fill="#C4B5FD" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" font-weight="600">NEW COLLECTION</text>
+  <rect x="74" y="138" width="240" height="16" rx="4" fill="#E2E8F0" />
+  <rect x="74" y="162" width="180" height="10" rx="4" fill="#64748B" />
+  <rect x="74" y="182" width="96" height="18" rx="6" fill="url(#acc1)" />
+  <circle cx="458" cy="148" r="42" fill="#7C3AED" fill-opacity="0.22" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.5" />
+
+  <!-- Cart Sidebar -->
+  <rect x="548" y="84" width="200" height="368" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
+  <text x="568" y="114" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">Cart Summary</text>
+  <rect x="568" y="132" width="160" height="54" rx="8" fill="#1E293B" />
+  <rect x="580" y="144" width="32" height="30" rx="6" fill="#7C3AED" fill-opacity="0.4" />
+  <rect x="622" y="148" width="84" height="8" rx="3" fill="#CBD5E1" />
+  <rect x="622" y="164" width="48" height="6" rx="3" fill="#22D3EE" />
+
+  <rect x="568" y="198" width="160" height="54" rx="8" fill="#1E293B" />
+  <rect x="580" y="210" width="32" height="30" rx="6" fill="#2563EB" fill-opacity="0.4" />
+  <rect x="622" y="214" width="76" height="8" rx="3" fill="#CBD5E1" />
+  <rect x="622" y="230" width="54" height="6" rx="3" fill="#22D3EE" />
+
+  <line x1="568" y1="364" x2="728" y2="364" stroke="#334155" />
+  <rect x="568" y="378" width="72" height="10" rx="3" fill="#94A3B8" />
+  <rect x="676" y="378" width="52" height="10" rx="3" fill="#F8FAFC" />
+  <rect x="568" y="404" width="160" height="32" rx="8" fill="url(#acc1)" />
+  <text x="648" y="424" text-anchor="middle" fill="#090D1F" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Checkout with Stripe</text>
+
+  <!-- Product Grid -->
+  <g transform="translate(52, 228)">
+    <rect width="150" height="224" rx="12" fill="#0F172A" stroke="#1E293B" />
+    <rect x="14" y="14" width="122" height="110" rx="8" fill="#17203B" />
+    <rect x="14" y="140" width="96" height="10" rx="3" fill="#E2E8F0" />
+    <rect x="14" y="158" width="60" height="8" rx="3" fill="#64748B" />
+    <rect x="14" y="184" width="52" height="22" rx="6" fill="#7C3AED" fill-opacity="0.35" />
+  </g>
+  <g transform="translate(217, 228)">
+    <rect width="150" height="224" rx="12" fill="#0F172A" stroke="#1E293B" />
+    <rect x="14" y="14" width="122" height="110" rx="8" fill="#17203B" />
+    <rect x="14" y="140" width="102" height="10" rx="3" fill="#E2E8F0" />
+    <rect x="14" y="158" width="70" height="8" rx="3" fill="#64748B" />
+    <rect x="14" y="184" width="52" height="22" rx="6" fill="#2563EB" fill-opacity="0.35" />
+  </g>
+  <g transform="translate(382, 228)">
+    <rect width="150" height="224" rx="12" fill="#0F172A" stroke="#1E293B" />
+    <rect x="14" y="14" width="122" height="110" rx="8" fill="#17203B" />
+    <rect x="14" y="140" width="88" height="10" rx="3" fill="#E2E8F0" />
+    <rect x="14" y="158" width="55" height="8" rx="3" fill="#64748B" />
+    <rect x="14" y="184" width="52" height="22" rx="6" fill="#22D3EE" fill-opacity="0.3" />
+  </g>
+</svg>
